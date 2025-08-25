@@ -1,0 +1,135 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading{
+  transform: translate(150px);
+  margin-bottom: 20px;
+  font-size: 3rem;
+}
+
+body,html{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: rgb(3, 1, 45); */
+  background-color: #087E8B;
+}
+
+.true{
+  text-decoration: line-through;
+}
+.false{
+  text-decoration: none;
+}
+
+.main{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  align-items: stretch;
+  grid-template-rows: 3.2rem;
+}
+
+
+.input{
+  height: 2rem;
+  width: 15rem;
+  padding: 0.4rem;
+  font-size: 1rem;
+  border: 2px solid #17301C;
+  border-radius: 20px;
+  outline: none;
+  background-color: #DAEFB3;
+
+}
+
+.elm-div {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 14rem 9rem 2rem 2rem;
+  grid-auto-rows: min-content;
+  grid-template-rows: auto;
+  gap: 20px;
+  background-color: #DAEFB3;
+  padding: 0.3rem;
+  border-radius: 30px;
+  align-items: center;
+  border: 2px solid #17301C;
+}
+.date{
+  border: 2px solid #17301C;
+  padding: 0.4rem;
+  border-radius: 20px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #DAEFB3;
+
+}
+
+.todo{
+  /* height: 2rem; */
+  width: 14rem;
+  padding: 0.4rem;
+  font-size: 1.5rem;
+  overflow-wrap: break-word;
+  /* color: white; */
+}
+
+.todoapp{
+  background-color: white;
+}
+
+.add-btn {
+  height: 3rem;
+  width: 5rem;
+  font-size: 1rem;
+  background-color: #17301C;
+  cursor: pointer;
+  border-radius: 50px;
+  border: 2px solid #17301C;
+  outline: none;
+  color: #DAEFB3;
+  
+} 
+.add-btn:hover{
+    background-color: #087E8B;
+    color: white;
+  }
+
+
+.tick-btn,
+.del-btn {
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  background-color: transparent;
+  /* font-size: 3rem; */
+  cursor: pointer;
+  /* border-radius: 50px; */
+  border: none;
+}
+
+.check{
+  color: #1fa24b;
+  font-size: 2.1rem;
+}
+.check:hover{
+  color: #03200c;
+}
+.del{
+  /* background-color: none; */
+  color: #e81721;
+  font-size: 3rem;
+}
+.del:hover{
+  color: #5b050a;
+}
